@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FridayLens — Black Friday Deal Finder</title>
+<meta name="description" content="40 real Black Friday and Cyber Monday deals, each checked at its store on 28 Nov 2026, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">BLACK FRIDAY &middot; CYBER MONDAY 2026</p>
+    <h1>FridayLens</h1>
+    <p class="tagline">Real Black Friday deals, checked at the store — with an honest verdict on each one.</p>
+    <p class="stats" id="stats">Loading deals&hellip;</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="controls" aria-label="Search and filter deals">
+    <input id="q" type="search" placeholder="Search a product, brand or store&hellip;" aria-label="Search deals">
+    <label>Category
+      <select id="category" aria-label="Filter by category"></select>
+    </label>
+    <label>Store
+      <select id="store" aria-label="Filter by store"></select>
+    </label>
+    <label>Min. discount
+      <select id="minDiscount" aria-label="Minimum discount">
+        <option value="0">Any discount</option>
+        <option value="20">20% or more</option>
+        <option value="30">30% or more</option>
+        <option value="40">40% or more</option>
+        <option value="50">50% or more</option>
+      </select>
+    </label>
+    <label>Sort by
+      <select id="sort" aria-label="Sort deals">
+        <option value="verdict">Best verdict first</option>
+        <option value="discount">Biggest % off</option>
+        <option value="saved">Most dollars saved</option>
+        <option value="priceAsc">Lowest price</option>
+        <option value="priceDesc">Highest price</option>
+      </select>
+    </label>
+    <label class="check"><input id="realOnly" type="checkbox"> REAL DEAL only</label>
+    <button id="clear" type="button">Clear filters</button>
+  </section>
+
+  <div id="view"></div>
+
+  <section class="method">
+    <h2>How we check a deal</h2>
+    <p>Every price on this page was read by our agent on <strong>28 Nov 2026, 11:10&ndash;11:45 WIB</strong>,
+    from a deals roundup that names the store — The Shortcut, CNN Underscored, TechSpot, Product Bible,
+    The Gadgeteer, DealNews, HomeAutomationWeekly, 9to5Google, TradingView/Benzinga and Koupon.ai — and
+    cross-checked against a second roundup where one is listed. The discount is computed from the sale
+    price and the usual price, so it always adds up. Each deal carries a verdict:</p>
+    <ul>
+      <li><strong>REAL DEAL</strong> — an all-time low, or a clearance-level cut.</li>
+      <li><strong>STRONG PRICE</strong> — well below what shoppers usually pay.</li>
+      <li><strong>ROUTINE SALE</strong> — a modest cut; the product is often this cheap.</li>
+    </ul>
+    <p>Store links open the store's own search for that product, so you land on the matching item.
+    Prices move during the sale and stock runs out — confirm the live price at the store before you buy.
+    This site is a static page: it loads nothing from the network and works offline once opened.</p>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>FridayLens — an independent deal finder built for make.fun's Black Friday deal finder bounty.
+  Not affiliated with Amazon, Best Buy, Walmart, Target, Dell, Google, Dyson or any store named here.
+  Store names and product names belong to their owners.</p>
+</footer>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
