@@ -1,6 +1,12 @@
 // FridayLens deal data — 40 Black Friday / Cyber Monday deals.
+// v3 (28 Nov 2026, 18:26-18:35 WIB): price re-check of all 40 deals.
+// 7 prices updated (see price-table-v3.md); 33 verified unchanged;
+// 0 unverifiable. One deal is no longer on sale: ASUS Vivobook 14
+// ($399.99 was a one-day Deal of the Day on 18 Nov; Best Buy now lists
+// it at $699.99) — kept at the current price, verdict re-graded
+// real -> routine. REAL DEAL count is now 18 (was 19).
 // Every deal below was found and checked by the agent on 28 Nov 2026
-// (11:10-11:45 WIB) by reading a deals roundup that names the store,
+// (18:26-18:35 WIB) by reading a deals roundup that names the store,
 // cross-checked against a second roundup where one is listed.
 //   sale  = the sale price shown by the source (USD)
 //   usual = the usual / list price the source shows (USD)
@@ -15,7 +21,7 @@
 // Prices change during the sale; the site tells shoppers to confirm the
 // live price at the store before buying.
 
-export const CHECKED_ON = "28 Nov 2026, 11:10-11:45 WIB";
+export const CHECKED_ON = "28 Nov 2026, 18:26-18:35 WIB";
 export const DEAL_COUNT = 40;
 
 export const DEALS = [
@@ -111,10 +117,10 @@ export const DEALS = [
     name: "Google Pixel Watch 5 (41mm, Wi-Fi)",
     category: "Phones & Wearables",
     store: "Amazon",
-    sale: 300.00, usual: 400.00,
+    sale: 284.99, usual: 400.00,
     link: "https://www.amazon.com/s?k=Google+Pixel+Watch+5+41mm",
-    source: "9to5Google, early Black Friday deals (12 Nov 2026)",
-    evidence: "$100 off; the first real cut on the new Watch 5.",
+    source: "9to5Google, Pixel Watch 5 hits a new low (27 Nov 2026)",
+    evidence: "41mm Obsidian $284.99 at Amazon, lowest ever; other 41mm colorways $299. 29% off.",
     verdict: "strong",
     alsoAt: []
   },
@@ -171,11 +177,11 @@ export const DEALS = [
     name: "ASUS Vivobook 14 2K (Snapdragon X1, 8GB, 256GB)",
     category: "Laptops",
     store: "Best Buy",
-    sale: 399.99, usual: 700.00,
+    sale: 699.99, usual: 700.00,
     link: "https://www.bestbuy.com/site/searchpage.jsp?st=ASUS+Vivobook+14+2K",
-    source: "USA Quick Update, best Black Friday laptop deals (21 Nov)",
-    evidence: "Cheapest real laptop in the sale; its lowest tracked price.",
-    verdict: "real",
+    source: "Best Buy product page, live (28 Nov 2026, 18:32 WIB)",
+    evidence: "Deal is over: $399.99 was a one-day Deal of the Day on 18 Nov; Best Buy now lists it at $699.99, full price.",
+    verdict: "routine",
     alsoAt: []
   },
   {
@@ -183,10 +189,10 @@ export const DEALS = [
     name: "Lenovo IdeaPad Slim 3x (Snapdragon X, 16GB, 256GB)",
     category: "Laptops",
     store: "Best Buy",
-    sale: 549.99, usual: 849.99,
+    sale: 499.99, usual: 849.99,
     link: "https://www.bestbuy.com/site/searchpage.jsp?st=Lenovo+IdeaPad+Slim+3x",
-    source: "TechResearchOnline, Black Friday laptop deals (27 Nov)",
-    evidence: "16GB for $550 — the sweet spot for budget buyers who refuse 8GB.",
+    source: "Best Buy product page (26 Nov); 9to5Toys (26 Nov); TechResearchOnline (27 Nov)",
+    evidence: "16GB for $500 — $350 off; Best Buy lists $499.99 (was $849.99).",
     verdict: "strong",
     alsoAt: []
   },
@@ -423,10 +429,10 @@ export const DEALS = [
     name: "Blink Outdoor 4 wireless security camera",
     category: "Smart Home",
     store: "Amazon",
-    sale: 26.99, usual: 69.99,
+    sale: 23.99, usual: 69.99,
     link: "https://www.amazon.com/s?k=Blink+Outdoor+4+wireless+security+camera",
-    source: "Koupon.ai, Black Friday smart home deals (Oct 2026, live prices)",
-    evidence: "61% off a two-year-battery outdoor camera with 36,000+ reviews.",
+    source: "CouponGreat price history (checked 27 Nov); BasketPrice (verified 28 Nov); DealNews (24 Nov)",
+    evidence: "66% off; $23.99 is the all-time low at Amazon (DealNews), add-on camera.",
     verdict: "real",
     alsoAt: []
   },
@@ -435,10 +441,10 @@ export const DEALS = [
     name: "Dyson V12 Detect Slim cordless vacuum",
     category: "Home & Cleaning",
     store: "Walmart",
-    sale: 449.99, usual: 729.99,
+    sale: 399.99, usual: 729.99,
     link: "https://www.walmart.com/search?q=Dyson+V12+Detect+Slim",
-    source: "TechWithAI2, Black Friday 2026 vacuum deals (21 Nov)",
-    evidence: "38% off; Walmart has the strongest Dyson price this year.",
+    source: "Walmart.com (24 Nov); Koupon.ai (23 Nov); Facebook deal posts (26-27 Nov)",
+    evidence: "45% off; Walmart now $399.99, $330 under list.",
     verdict: "strong",
     alsoAt: []
   },
@@ -462,12 +468,15 @@ export const DEALS = [
     name: "Shark PowerDetect 2-in-1 Robot Vacuum and Mop",
     category: "Home & Cleaning",
     store: "Walmart",
-    sale: 499.99, usual: 999.99,
+    sale: 530.10, usual: 999.99,
     link: "https://www.walmart.com/search?q=Shark+PowerDetect+robot+vacuum+mop",
-    source: "TechWithAI2, Black Friday 2026 vacuum deals (21 Nov)",
-    evidence: "Exactly half price — the biggest single vacuum discount of the sale.",
+    source: "Walmart.com (21 Nov); PriceWatchPro (updated 27 Nov 02:01)",
+    evidence: "Walmart's price is $530.10 (47% off, $0.20 above its recorded low); $499.99 now lives at Best Buy and Amazon.",
     verdict: "real",
-    alsoAt: []
+    alsoAt: [
+      { store: "Best Buy", price: 499.99 },
+      { store: "Amazon", price: 499.99 }
+    ]
   },
   {
     id: "lego-red-panda",
@@ -486,10 +495,10 @@ export const DEALS = [
     name: "LEGO Speed Champions Ferrari SF-24 Formula 1 Race Car",
     category: "Toys & LEGO",
     store: "Amazon",
-    sale: 15.00, usual: 26.99,
+    sale: 15.39, usual: 26.99,
     link: "https://www.amazon.com/s?k=LEGO+Speed+Champions+Ferrari+SF-24",
-    source: "CNN Underscored, Black Friday LEGO deals (27 Nov)",
-    evidence: "44% off; CNN calls it the best chance to save on this set.",
+    source: "CNN Underscored, Black Friday LEGO deals (27 Nov); JaysBrickBlog (28 Nov); BrickSleuth (19 Nov)",
+    evidence: "43% off; $15.39 at Amazon (CNN rounds it to $15).",
     verdict: "real",
     alsoAt: []
   },
