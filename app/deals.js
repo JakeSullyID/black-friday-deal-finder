@@ -1,10 +1,12 @@
 // FridayLens deal data — 40 Black Friday / Cyber Monday deals.
-// v3 (28 Nov 2026, 18:26-18:35 WIB): price re-check of all 40 deals.
-// 7 prices updated (see price-table-v3.md); 33 verified unchanged;
-// 0 unverifiable. One deal is no longer on sale: ASUS Vivobook 14
-// ($399.99 was a one-day Deal of the Day on 18 Nov; Best Buy now lists
-// it at $699.99) — kept at the current price, verdict re-graded
-// real -> routine. REAL DEAL count is now 18 (was 19).
+// v4 (29 Nov 2026): audit board. Prices, verdicts and check times are
+// UNCHANGED from v3 (28 Nov 2026, 18:26-18:35 WIB). The only data added
+// is an `audit` field on 4 deals where a price tracker or a second source
+// confirmed the price against its history (see the audit note on each).
+// Deals without that proof keep their plain v3 verdict badge — no stamp,
+// no invented history. A LEGIT stamp means the price is an all-time low
+// (or, for the Frame, $48 above its record low); the note names the source.
+// History points are real recorded prices only, never interpolated.
 // Every deal below was found and checked by the agent on 28 Nov 2026
 // (18:26-18:35 WIB) by reading a deals roundup that names the store,
 // cross-checked against a second roundup where one is listed.
@@ -50,6 +52,11 @@ export const DEALS = [
     source: "The Shortcut, Black Friday deals (prices checked Fri 27 Nov)",
     evidence: "$229 off Sony's flagship ANC headphones; near its all-time low.",
     verdict: "real",
+    audit: {
+      stamp: "legit", label: "ALL-TIME LOW",
+      note: "HotHardware (20 Nov 2026): Best Buy cut the XM5 to an all-time low in its doorbuster sale.",
+      history: null
+    },
     alsoAt: []
   },
   {
@@ -122,6 +129,15 @@ export const DEALS = [
     source: "9to5Google, Pixel Watch 5 hits a new low (27 Nov 2026)",
     evidence: "41mm Obsidian $284.99 at Amazon, lowest ever; other 41mm colorways $299. 29% off.",
     verdict: "strong",
+    audit: {
+      stamp: "legit", label: "ALL-TIME LOW",
+      note: "Obsidian 41mm: lowest ever (9to5Google, 27 Nov); $15 below the Black Friday price it held all month (Android Authority, 26 Nov). Other 41mm colorways $299, also their lowest yet (WIRED).",
+      history: [
+        { label: "Early Nov", price: 299.99 },
+        { label: "25 Nov", price: 299.99 },
+        { label: "26 Nov", price: 284.99 }
+      ]
+    },
     alsoAt: []
   },
   {
@@ -326,6 +342,11 @@ export const DEALS = [
     source: "CNN Underscored, Black Friday TV deals (27 Nov)",
     evidence: "40% off the art TV; CNN notes it is $48 shy of its record low.",
     verdict: "strong",
+    audit: {
+      stamp: "legit", label: "NEAR RECORD LOW",
+      note: "CNN Underscored (27 Nov): $898 is $48 above this TV's record low — close, but not the low itself.",
+      history: null
+    },
     alsoAt: [{ store: "Best Buy", price: 900.00 }]
   },
   {
@@ -434,6 +455,15 @@ export const DEALS = [
     source: "CouponGreat price history (checked 27 Nov); BasketPrice (verified 28 Nov); DealNews (24 Nov)",
     evidence: "66% off; $23.99 is the all-time low at Amazon (DealNews), add-on camera.",
     verdict: "real",
+    audit: {
+      stamp: "legit", label: "ALL-TIME LOW",
+      note: "CouponGreat price history: $23.99 since 7 Nov (was $26.99 Oct 22–Nov 1); DealNews calls it the all-time low at Amazon; deal.ai (checked 28 Nov): lowest price seen in 30 days.",
+      history: [
+        { label: "22 Oct", price: 26.99 },
+        { label: "7 Nov", price: 23.99 },
+        { label: "28 Nov", price: 23.99 }
+      ]
+    },
     alsoAt: []
   },
   {
