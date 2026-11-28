@@ -3,7 +3,7 @@
 
 import { DEALS, CHECKED_ON } from "./deals.js";
 import { CATEGORIES, STORES, applyFilters } from "./filters.js";
-import { listHTML, topPicksHTML, detailHTML } from "./views.js";
+import { listHTML, topPicksHTML, detailHTML, countHTML } from "./views.js";
 
 const state = {
   q: "", category: "All", store: "All", minDiscount: 0,
@@ -28,7 +28,7 @@ function render() {
     view.innerHTML = detailHTML(hash.slice(7));
     document.title = "FridayLens — deal detail";
   } else {
-    view.innerHTML = topPicksHTML(state) + listHTML(state);
+    view.innerHTML = countHTML(state) + topPicksHTML(state) + listHTML(state);
     document.title = "FridayLens — Black Friday Deal Finder";
   }
   window.scrollTo(0, 0);
@@ -53,7 +53,7 @@ function init() {
   const stats = $("stats");
   if (stats) {
     const real = DEALS.filter((d) => d.verdict === "real").length;
-    stats.textContent = `${DEALS.length} deals checked · ${real} REAL DEAL · prices read ${CHECKED_ON}`;
+    stats.innerHTML = `<b>${DEALS.length} deals checked</b> &middot; <b>${real} REAL DEAL</b> &middot; prices read ${CHECKED_ON}`;
   }
   render();
 }

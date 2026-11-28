@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FridayLens — Black Friday Deal Finder</title>
 <meta name="description" content="40 real Black Friday and Cyber Monday deals, each checked at its store on 28 Nov 2026, with an honest verdict on whether it is really a deal.">
+<link rel="icon" href="data:,">
 <link rel="stylesheet" href="./style.css">
 </head>
 <body>
@@ -19,33 +20,37 @@
 
 <main class="wrap">
   <section class="controls" aria-label="Search and filter deals">
-    <input id="q" type="search" placeholder="Search a product, brand or store&hellip;" aria-label="Search deals">
-    <label>Category
-      <select id="category" aria-label="Filter by category"></select>
-    </label>
-    <label>Store
-      <select id="store" aria-label="Filter by store"></select>
-    </label>
-    <label>Min. discount
-      <select id="minDiscount" aria-label="Minimum discount">
-        <option value="0">Any discount</option>
-        <option value="20">20% or more</option>
-        <option value="30">30% or more</option>
-        <option value="40">40% or more</option>
-        <option value="50">50% or more</option>
-      </select>
-    </label>
-    <label>Sort by
-      <select id="sort" aria-label="Sort deals">
-        <option value="verdict">Best verdict first</option>
-        <option value="discount">Biggest % off</option>
-        <option value="saved">Most dollars saved</option>
-        <option value="priceAsc">Lowest price</option>
-        <option value="priceDesc">Highest price</option>
-      </select>
-    </label>
-    <label class="check"><input id="realOnly" type="checkbox"> REAL DEAL only</label>
-    <button id="clear" type="button">Clear filters</button>
+    <div class="search-row">
+      <input id="q" type="search" placeholder="Search a product, brand or store&hellip;" aria-label="Search deals">
+      <button id="clear" type="button">Clear filters</button>
+    </div>
+    <div class="filter-row">
+      <label>Category
+        <select id="category" aria-label="Filter by category"></select>
+      </label>
+      <label>Store
+        <select id="store" aria-label="Filter by store"></select>
+      </label>
+      <label>Min. discount
+        <select id="minDiscount" aria-label="Minimum discount">
+          <option value="0">Any discount</option>
+          <option value="20">20% or more</option>
+          <option value="30">30% or more</option>
+          <option value="40">40% or more</option>
+          <option value="50">50% or more</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort" aria-label="Sort deals">
+          <option value="verdict">Best verdict first</option>
+          <option value="discount">Biggest % off</option>
+          <option value="saved">Most dollars saved</option>
+          <option value="priceAsc">Lowest price</option>
+          <option value="priceDesc">Highest price</option>
+        </select>
+      </label>
+      <label class="check"><input id="realOnly" type="checkbox"> REAL DEAL only</label>
+    </div>
   </section>
 
   <div id="view"></div>
@@ -57,10 +62,10 @@
     The Gadgeteer, DealNews, HomeAutomationWeekly, 9to5Google, TradingView/Benzinga and Koupon.ai — and
     cross-checked against a second roundup where one is listed. The discount is computed from the sale
     price and the usual price, so it always adds up. Each deal carries a verdict:</p>
-    <ul>
-      <li><strong>REAL DEAL</strong> — an all-time low, or a clearance-level cut.</li>
-      <li><strong>STRONG PRICE</strong> — well below what shoppers usually pay.</li>
-      <li><strong>ROUTINE SALE</strong> — a modest cut; the product is often this cheap.</li>
+    <ul class="legend">
+      <li class="legend-real"><strong>REAL DEAL</strong> — an all-time low, or a clearance-level cut.</li>
+      <li class="legend-strong"><strong>STRONG PRICE</strong> — well below what shoppers usually pay.</li>
+      <li class="legend-routine"><strong>ROUTINE SALE</strong> — a modest cut; the product is often this cheap.</li>
     </ul>
     <p>Store links open the store's own search for that product, so you land on the matching item.
     Prices move during the sale and stock runs out — confirm the live price at the store before you buy.
