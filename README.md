@@ -6,6 +6,8 @@
 
 FridayLens — a Black Friday and Cyber Monday deal finder with 40 real deals, each checked at its store on 28 Nov 2026, with an honest verdict on whether it is really a deal. Searchable and filterable by category, store and discount; best deals first; the same product compared across stores.
 
+v4 turns the list into an audit board: every card shows the retailer's claim next to our verdict, and 4 deals carry a LEGIT stamp backed by a price-history check (Blink Outdoor 4, Pixel Watch 5, Sony WH-1000XM5 all-time lows; Samsung The Frame 65 near its record low). Deals without that proof keep their plain verdict — no stamp, no guess.
+
 ## Run it
 
 ```sh
